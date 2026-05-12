@@ -1,0 +1,64 @@
+# Mulungushi University Portal - Page Structure Configuration
+# Update these selectors based on actual portal inspection
+
+mulungushi_portal:
+  base_url: "https://edurole.mu.ac.zm/login"  # Update with actual URL
+  login_url: "https://edurole.mu.ac.zm/login"
+  
+  pages:
+    dashboard:
+      url: "/student/dashboard"
+      selectors:
+        welcome_message: ".welcome-text, .user-greeting, h2:contains('Welcome')"
+        student_name: ".student-name, .profile-name"
+        student_id: ".student-id, .registration-number"
+    
+    grades:
+      url: "/student/academic/grades"
+      selectors:
+        semester_dropdown: "#semester, .semester-select, select[name='semester']"
+        grade_table: "table.grades-table, .grades-list table, table:has(th:contains('Course'))"
+        table_rows: "tbody tr"
+        course_code: "td:nth-child(1), .course-code"
+        course_name: "td:nth-child(2), .course-title"
+        credits: "td:nth-child(3), .credits, td:contains('Credit')"
+        grade: "td:nth-child(4), .grade-letter, td:contains('Grade')"
+        gpa: ".gpa-value, .semester-gpa, .cgpa"
+    
+    balance:
+      url: "/student/finance/balance"
+      selectors:
+        balance_amount: ".balance-amount, .current-balance, .fee-balance"
+        due_date: ".due-date, .payment-deadline"
+        outstanding: ".outstanding-fees, .amount-due"
+        paid_amount: ".paid-amount, .amount-paid"
+        transaction_table: "table.transactions, .payment-history table"
+    
+    courses:
+      url: "/student/courses/current"
+      selectors:
+        course_table: "table.enrolled-courses, .course-list table"
+        course_code: "td:nth-child(1), .course-code"
+        course_name: "td:nth-child(2), .course-name"
+        credits: "td:nth-child(3), .credit-hours"
+        schedule: "td:nth-child(4), .schedule, .time-slot"
+        lecturer: "td:nth-child(5), .lecturer, .instructor"
+    
+    fees:
+      url: "/student/finance/fee-structure"
+      selectors:
+        fee_table: "table.fee-structure, .fees-table"
+        fee_item: "td:nth-child(1)"
+        fee_amount: "td:nth-child(2)"
+        payment_status: ".payment-status, .status-badge"
+
+  # Navigation patterns
+  navigation:
+    login_form: "form#loginForm, form[action*='login']"
+    username_field: "#username, #studentId, input[name='username']"
+    password_field: "#password, input[name='password']"
+    submit_button: "button[type='submit'], input[type='submit']"
+    
+    # Common elements across pages
+    logout_button: ".logout-btn, a:contains('Logout')"
+    menu_links: "nav a, .sidebar-menu a"

@@ -1,0 +1,336 @@
+Collecting fastapi==0.115.0 (from -r backend/requirements.txt (line 1))
+  Downloading fastapi-0.115.0-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn==0.30.0 (from -r backend/requirements.txt (line 2))
+  Downloading uvicorn-0.30.0-py3-none-any.whl.metadata (6.3 kB)
+Collecting python-dotenv==1.0.0 (from -r backend/requirements.txt (line 3))
+  Downloading python_dotenv-1.0.0-py3-none-any.whl.metadata (21 kB)
+Requirement already satisfied: langchain==0.3.14 in c:\users\user\anaconda\lib\site-packages (from -r backend/requirements.txt (line 4)) (0.3.14)
+Requirement already satisfied: langchain-openai==0.3.0 in c:\users\user\anaconda\lib\site-packages (from -r backend/requirements.txt (line 5)) (0.3.0)
+Requirement already satisfied: langgraph==0.2.64 in c:\users\user\anaconda\lib\site-packages (from -r backend/requirements.txt (line 6)) (0.2.64)
+Requirement already satisfied: langchain-chroma>=0.1.0 in c:\users\user\anaconda\lib\site-packages (from -r backend/requirements.txt (line 7)) (1.1.0)
+Requirement already satisfied: chromadb>=0.5.0 in c:\users\user\anaconda\lib\site-packages (from -r backend/requirements.txt (line 8)) (1.5.7)
+Requirement already satisfied: openai>=1.0.0 in c:\users\user\anaconda\lib\site-packages (from -r backend/requirements.txt (line 9)) (1.109.1)
+Requirement already satisfied: pypdf>=4.0.0 in c:\users\user\anaconda\lib\site-packages (from -r backend/requirements.txt (line 10)) (6.10.0)
+Requirement already satisfied: python-docx>=1.1.0 in c:\users\user\anaconda\lib\site-packages (from -r backend/requirements.txt (line 11)) (1.2.0)
+Collecting python-pptx>=0.6.23 (from -r backend/requirements.txt (line 12))
+  Downloading python_pptx-1.0.2-py3-none-any.whl.metadata (2.5 kB)
+Collecting pandas==3.0.3 (from -r backend/requirements.txt (line 13))
+  Downloading pandas-3.0.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Requirement already satisfied: openpyxl>=3.1.0 in c:\users\user\anaconda\lib\site-packages (from -r backend/requirements.txt (line 14)) (3.1.5)
+Collecting playwright==1.46.0 (from -r backend/requirements.txt (line 15))
+  Downloading playwright-1.46.0-py3-none-win_amd64.whl.metadata (3.5 kB)
+Collecting pydantic==2.9.0 (from -r backend/requirements.txt (line 16))
+  Downloading pydantic-2.9.0-py3-none-any.whl.metadata (146 kB)
+Collecting httpx==0.27.0 (from -r backend/requirements.txt (line 17))
+  Downloading httpx-0.27.0-py3-none-any.whl.metadata (7.2 kB)
+Collecting pyyaml==6.0.1 (from -r backend/requirements.txt (line 18))
+  Downloading PyYAML-6.0.1.tar.gz (125 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting starlette<0.39.0,>=0.37.2 (from fastapi==0.115.0->-r backend/requirements.txt (line 1))
+  Downloading starlette-0.38.6-py3-none-any.whl.metadata (6.0 kB)
+Requirement already satisfied: typing-extensions>=4.8.0 in c:\users\user\anaconda\lib\site-packages (from fastapi==0.115.0->-r backend/requirements.txt (line 1)) (4.15.0)
+Requirement already satisfied: annotated-types>=0.4.0 in c:\users\user\anaconda\lib\site-packages (from pydantic==2.9.0->-r backend/requirements.txt (line 16)) (0.6.0)
+Collecting pydantic-core==2.23.2 (from pydantic==2.9.0->-r backend/requirements.txt (line 16))
+  Downloading pydantic_core-2.23.2-cp313-none-win_amd64.whl.metadata (6.7 kB)
+Requirement already satisfied: tzdata in c:\users\user\anaconda\lib\site-packages (from pydantic==2.9.0->-r backend/requirements.txt (line 16)) (2025.2)
+Requirement already satisfied: click>=7.0 in c:\users\user\anaconda\lib\site-packages (from uvicorn==0.30.0->-r backend/requirements.txt (line 2)) (8.2.1)
+Requirement already satisfied: h11>=0.8 in c:\users\user\anaconda\lib\site-packages (from uvicorn==0.30.0->-r backend/requirements.txt (line 2)) (0.16.0)
+Requirement already satisfied: SQLAlchemy<3,>=1.4 in c:\users\user\anaconda\lib\site-packages (from langchain==0.3.14->-r backend/requirements.txt (line 4)) (2.0.43)
+Requirement already satisfied: aiohttp<4.0.0,>=3.8.3 in c:\users\user\anaconda\lib\site-packages (from langchain==0.3.14->-r backend/requirements.txt (line 4)) (3.13.2)
+Requirement already satisfied: langchain-core<0.4.0,>=0.3.29 in c:\users\user\anaconda\lib\site-packages (from langchain==0.3.14->-r backend/requirements.txt (line 4)) (0.3.63)
+Requirement already satisfied: langchain-text-splitters<0.4.0,>=0.3.3 in c:\users\user\anaconda\lib\site-packages (from langchain==0.3.14->-r backend/requirements.txt (line 4)) (0.3.8)
+Requirement already satisfied: langsmith<0.3,>=0.1.17 in c:\users\user\anaconda\lib\site-packages (from langchain==0.3.14->-r backend/requirements.txt (line 4)) (0.2.11)
+Requirement already satisfied: numpy<3,>=1.26.2 in c:\users\user\anaconda\lib\site-packages (from langchain==0.3.14->-r backend/requirements.txt (line 4)) (2.3.5)
+Requirement already satisfied: requests<3,>=2 in c:\users\user\anaconda\lib\site-packages (from langchain==0.3.14->-r backend/requirements.txt (line 4)) (2.32.5)
+Requirement already satisfied: tenacity!=8.4.0,<10,>=8.1.0 in c:\users\user\anaconda\lib\site-packages (from langchain==0.3.14->-r backend/requirements.txt (line 4)) (9.1.2)
+Requirement already satisfied: tiktoken<1,>=0.7 in c:\users\user\anaconda\lib\site-packages (from langchain-openai==0.3.0->-r backend/requirements.txt (line 5)) (0.12.0)
+Requirement already satisfied: langgraph-checkpoint<3.0.0,>=2.0.10 in c:\users\user\anaconda\lib\site-packages (from langgraph==0.2.64->-r backend/requirements.txt (line 6)) (2.1.2)
+Requirement already satisfied: langgraph-sdk<0.2.0,>=0.1.42 in c:\users\user\anaconda\lib\site-packages (from langgraph==0.2.64->-r backend/requirements.txt (line 6)) (0.1.74)
+Requirement already satisfied: python-dateutil>=2.8.2 in c:\users\user\anaconda\lib\site-packages (from pandas==3.0.3->-r backend/requirements.txt (line 13)) (2.9.0.post0)
+Collecting greenlet==3.0.3 (from playwright==1.46.0->-r backend/requirements.txt (line 15))
+  Downloading greenlet-3.0.3.tar.gz (182 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pyee==11.1.0 (from playwright==1.46.0->-r backend/requirements.txt (line 15))
+  Downloading pyee-11.1.0-py3-none-any.whl.metadata (2.8 kB)
+Requirement already satisfied: anyio in c:\users\user\anaconda\lib\site-packages (from httpx==0.27.0->-r backend/requirements.txt (line 17)) (4.10.0)
+Requirement already satisfied: certifi in c:\users\user\anaconda\lib\site-packages (from httpx==0.27.0->-r backend/requirements.txt (line 17)) (2025.11.12)
+Requirement already satisfied: httpcore==1.* in c:\users\user\anaconda\lib\site-packages (from httpx==0.27.0->-r backend/requirements.txt (line 17)) (1.0.9)
+Requirement already satisfied: idna in c:\users\user\anaconda\lib\site-packages (from httpx==0.27.0->-r backend/requirements.txt (line 17)) (3.11)
+Requirement already satisfied: sniffio in c:\users\user\anaconda\lib\site-packages (from httpx==0.27.0->-r backend/requirements.txt (line 17)) (1.3.0)
+Requirement already satisfied: distro<2,>=1.7.0 in c:\users\user\anaconda\lib\site-packages (from openai>=1.0.0->-r backend/requirements.txt (line 9)) (1.9.0)
+Requirement already satisfied: jiter<1,>=0.4.0 in c:\users\user\anaconda\lib\site-packages (from openai>=1.0.0->-r backend/requirements.txt (line 9)) (0.14.0)
+Requirement already satisfied: tqdm>4 in c:\users\user\anaconda\lib\site-packages (from openai>=1.0.0->-r backend/requirements.txt (line 9)) (4.67.3)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in c:\users\user\anaconda\lib\site-packages (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend/requirements.txt (line 4)) (2.6.1)
+Requirement already satisfied: aiosignal>=1.4.0 in c:\users\user\anaconda\lib\site-packages (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend/requirements.txt (line 4)) (1.4.0)
+Requirement already satisfied: attrs>=17.3.0 in c:\users\user\anaconda\lib\site-packages (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend/requirements.txt (line 4)) (25.4.0)
+Requirement already satisfied: frozenlist>=1.1.1 in c:\users\user\anaconda\lib\site-packages (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend/requirements.txt (line 4)) (1.8.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in c:\users\user\anaconda\lib\site-packages (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend/requirements.txt (line 4)) (6.7.0)
+Requirement already satisfied: propcache>=0.2.0 in c:\users\user\anaconda\lib\site-packages (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend/requirements.txt (line 4)) (0.3.1)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in c:\users\user\anaconda\lib\site-packages (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend/requirements.txt (line 4)) (1.22.0)
+Requirement already satisfied: jsonpatch<2.0,>=1.33 in c:\users\user\anaconda\lib\site-packages (from langchain-core<0.4.0,>=0.3.29->langchain==0.3.14->-r backend/requirements.txt (line 4)) (1.33)
+Requirement already satisfied: packaging<25,>=23.2 in c:\users\user\anaconda\lib\site-packages (from langchain-core<0.4.0,>=0.3.29->langchain==0.3.14->-r backend/requirements.txt (line 4)) (24.2)
+Requirement already satisfied: jsonpointer>=1.9 in c:\users\user\anaconda\lib\site-packages (from jsonpatch<2.0,>=1.33->langchain-core<0.4.0,>=0.3.29->langchain==0.3.14->-r backend/requirements.txt (line 4)) (3.0.0)
+Requirement already satisfied: ormsgpack>=1.10.0 in c:\users\user\anaconda\lib\site-packages (from langgraph-checkpoint<3.0.0,>=2.0.10->langgraph==0.2.64->-r backend/requirements.txt (line 6)) (1.12.2)
+Requirement already satisfied: orjson>=3.10.1 in c:\users\user\anaconda\lib\site-packages (from langgraph-sdk<0.2.0,>=0.1.42->langgraph==0.2.64->-r backend/requirements.txt (line 6)) (3.11.8)
+Requirement already satisfied: requests-toolbelt<2.0.0,>=1.0.0 in c:\users\user\anaconda\lib\site-packages (from langsmith<0.3,>=0.1.17->langchain==0.3.14->-r backend/requirements.txt (line 4)) (1.0.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in c:\users\user\anaconda\lib\site-packages (from requests<3,>=2->langchain==0.3.14->-r backend/requirements.txt (line 4)) (3.4.4)
+Requirement already satisfied: urllib3<3,>=1.21.1 in c:\users\user\anaconda\lib\site-packages (from requests<3,>=2->langchain==0.3.14->-r backend/requirements.txt (line 4)) (2.5.0)
+Requirement already satisfied: regex>=2022.1.18 in c:\users\user\anaconda\lib\site-packages (from tiktoken<1,>=0.7->langchain-openai==0.3.0->-r backend/requirements.txt (line 5)) (2026.4.4)
+INFO: pip is looking at multiple versions of langchain-chroma to determine which version is compatible with other requirements. This could take a while.
+Collecting langchain-chroma>=0.1.0 (from -r backend/requirements.txt (line 7))
+  Downloading langchain_chroma-1.0.0-py3-none-any.whl.metadata (1.9 kB)
+  Downloading langchain_chroma-0.2.6-py3-none-any.whl.metadata (1.1 kB)
+Collecting langchain-core<0.4.0,>=0.3.29 (from langchain==0.3.14->-r backend/requirements.txt (line 4))
+  Downloading langchain_core-0.3.86-py3-none-any.whl.metadata (3.2 kB)
+INFO: pip is looking at multiple versions of langchain-core to determine which version is compatible with other requirements. This could take a while.
+  Downloading langchain_core-0.3.85-py3-none-any.whl.metadata (3.2 kB)
+  Downloading langchain_core-0.3.84-py3-none-any.whl.metadata (3.2 kB)
+  Downloading langchain_core-0.3.83-py3-none-any.whl.metadata (3.2 kB)
+  Downloading langchain_core-0.3.82-py3-none-any.whl.metadata (3.2 kB)
+  Downloading langchain_core-0.3.81-py3-none-any.whl.metadata (3.2 kB)
+  Downloading langchain_core-0.3.80-py3-none-any.whl.metadata (3.2 kB)
+  Downloading langchain_core-0.3.79-py3-none-any.whl.metadata (3.2 kB)
+INFO: pip is still looking at multiple versions of langchain-core to determine which version is compatible with other requirements. This could take a while.
+  Downloading langchain_core-0.3.78-py3-none-any.whl.metadata (3.2 kB)
+  Downloading langchain_core-0.3.77-py3-none-any.whl.metadata (3.2 kB)
+  Downloading langchain_core-0.3.76-py3-none-any.whl.metadata (3.7 kB)
+Collecting langchain-chroma>=0.1.0 (from -r backend/requirements.txt (line 7))
+  Downloading langchain_chroma-0.2.5-py3-none-any.whl.metadata (1.1 kB)
+INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+Collecting langchain-core<0.4.0,>=0.3.29 (from langchain==0.3.14->-r backend/requirements.txt (line 4))
+  Downloading langchain_core-0.3.75-py3-none-any.whl.metadata (5.7 kB)
+  Downloading langchain_core-0.3.74-py3-none-any.whl.metadata (5.8 kB)
+  Downloading langchain_core-0.3.73-py3-none-any.whl.metadata (5.8 kB)
+  Downloading langchain_core-0.3.72-py3-none-any.whl.metadata (5.8 kB)
+  Downloading langchain_core-0.3.71-py3-none-any.whl.metadata (5.8 kB)
+  Downloading langchain_core-0.3.70-py3-none-any.whl.metadata (5.8 kB)
+Collecting langchain-chroma>=0.1.0 (from -r backend/requirements.txt (line 7))
+  Downloading langchain_chroma-0.2.4-py3-none-any.whl.metadata (1.1 kB)
+Requirement already satisfied: build>=1.0.3 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.4.3)
+Requirement already satisfied: pydantic-settings>=2.0 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (2.12.0)
+Requirement already satisfied: pybase64>=1.4.1 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.4.3)
+Requirement already satisfied: onnxruntime>=1.14.1 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.24.4)
+Requirement already satisfied: opentelemetry-api>=1.2.0 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.41.0)
+Requirement already satisfied: opentelemetry-exporter-otlp-proto-grpc>=1.2.0 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.41.0)
+Requirement already satisfied: opentelemetry-sdk>=1.2.0 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.41.0)
+Requirement already satisfied: tokenizers>=0.13.2 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.22.2)
+Requirement already satisfied: pypika>=0.48.9 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.51.1)
+Requirement already satisfied: overrides>=7.3.1 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (7.7.0)
+Requirement already satisfied: importlib-resources in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (7.1.0)
+Requirement already satisfied: grpcio>=1.58.0 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.80.0)
+Requirement already satisfied: bcrypt>=4.0.1 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (5.0.0)
+Requirement already satisfied: typer>=0.9.0 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.20.0)
+Requirement already satisfied: kubernetes>=28.1.0 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (35.0.0)
+Requirement already satisfied: mmh3>=4.0.1 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (5.2.1)
+Requirement already satisfied: rich>=10.11.0 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (14.2.0)
+Requirement already satisfied: jsonschema>=4.19.0 in c:\users\user\anaconda\lib\site-packages (from chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (4.25.0)
+Requirement already satisfied: lxml>=3.1.0 in c:\users\user\anaconda\lib\site-packages (from python-docx>=1.1.0->-r backend/requirements.txt (line 11)) (5.3.0)
+Requirement already satisfied: Pillow>=3.3.2 in c:\users\user\anaconda\lib\site-packages (from python-pptx>=0.6.23->-r backend/requirements.txt (line 12)) (12.0.0)
+Collecting XlsxWriter>=0.5.7 (from python-pptx>=0.6.23->-r backend/requirements.txt (line 12))
+  Downloading xlsxwriter-3.2.9-py3-none-any.whl.metadata (2.7 kB)
+Requirement already satisfied: et-xmlfile in c:\users\user\anaconda\lib\site-packages (from openpyxl>=3.1.0->-r backend/requirements.txt (line 14)) (2.0.0)
+Requirement already satisfied: pyproject_hooks in c:\users\user\anaconda\lib\site-packages (from build>=1.0.3->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.2.0)
+Requirement already satisfied: colorama in c:\users\user\anaconda\lib\site-packages (from build>=1.0.3->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.4.6)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in c:\users\user\anaconda\lib\site-packages (from jsonschema>=4.19.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (2025.9.1)
+Requirement already satisfied: referencing>=0.28.4 in c:\users\user\anaconda\lib\site-packages (from jsonschema>=4.19.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.37.0)
+Requirement already satisfied: rpds-py>=0.7.1 in c:\users\user\anaconda\lib\site-packages (from jsonschema>=4.19.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.28.0)
+Requirement already satisfied: six>=1.9.0 in c:\users\user\anaconda\lib\site-packages (from kubernetes>=28.1.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.17.0)
+Requirement already satisfied: websocket-client!=0.40.0,!=0.41.*,!=0.42.*,>=0.32.0 in c:\users\user\anaconda\lib\site-packages (from kubernetes>=28.1.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.8.0)
+Requirement already satisfied: requests-oauthlib in c:\users\user\anaconda\lib\site-packages (from kubernetes>=28.1.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (2.0.0)
+Requirement already satisfied: durationpy>=0.7 in c:\users\user\anaconda\lib\site-packages (from kubernetes>=28.1.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.10)
+Requirement already satisfied: flatbuffers in c:\users\user\anaconda\lib\site-packages (from onnxruntime>=1.14.1->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (25.12.19)
+Requirement already satisfied: protobuf in c:\users\user\anaconda\lib\site-packages (from onnxruntime>=1.14.1->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (6.33.6)
+Requirement already satisfied: sympy in c:\users\user\anaconda\lib\site-packages (from onnxruntime>=1.14.1->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.14.0)
+Requirement already satisfied: importlib-metadata<8.8.0,>=6.0 in c:\users\user\anaconda\lib\site-packages (from opentelemetry-api>=1.2.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (8.7.0)
+Requirement already satisfied: zipp>=3.20 in c:\users\user\anaconda\lib\site-packages (from importlib-metadata<8.8.0,>=6.0->opentelemetry-api>=1.2.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (3.23.0)
+Requirement already satisfied: googleapis-common-protos~=1.57 in c:\users\user\anaconda\lib\site-packages (from opentelemetry-exporter-otlp-proto-grpc>=1.2.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.74.0)
+Requirement already satisfied: opentelemetry-exporter-otlp-proto-common==1.41.0 in c:\users\user\anaconda\lib\site-packages (from opentelemetry-exporter-otlp-proto-grpc>=1.2.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.41.0)
+Requirement already satisfied: opentelemetry-proto==1.41.0 in c:\users\user\anaconda\lib\site-packages (from opentelemetry-exporter-otlp-proto-grpc>=1.2.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.41.0)
+Requirement already satisfied: opentelemetry-semantic-conventions==0.62b0 in c:\users\user\anaconda\lib\site-packages (from opentelemetry-sdk>=1.2.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.62b0)
+Requirement already satisfied: typing-inspection>=0.4.0 in c:\users\user\anaconda\lib\site-packages (from pydantic-settings>=2.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.4.2)
+Requirement already satisfied: markdown-it-py>=2.2.0 in c:\users\user\anaconda\lib\site-packages (from rich>=10.11.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (2.2.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in c:\users\user\anaconda\lib\site-packages (from rich>=10.11.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (2.19.2)
+Requirement already satisfied: mdurl~=0.1 in c:\users\user\anaconda\lib\site-packages (from markdown-it-py>=2.2.0->rich>=10.11.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.1.2)
+Requirement already satisfied: huggingface-hub<2.0,>=0.16.4 in c:\users\user\anaconda\lib\site-packages (from tokenizers>=0.13.2->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.10.2)
+Requirement already satisfied: filelock>=3.10.0 in c:\users\user\anaconda\lib\site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers>=0.13.2->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (3.20.0)
+Requirement already satisfied: fsspec>=2023.5.0 in c:\users\user\anaconda\lib\site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers>=0.13.2->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (2025.10.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.4.3 in c:\users\user\anaconda\lib\site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers>=0.13.2->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.4.3)
+Requirement already satisfied: shellingham>=1.3.0 in c:\users\user\anaconda\lib\site-packages (from typer>=0.9.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.5.4)
+Requirement already satisfied: httptools>=0.5.0 in c:\users\user\anaconda\lib\site-packages (from uvicorn[standard]>=0.18.3->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (0.7.1)
+Requirement already satisfied: watchfiles>=0.13 in c:\users\user\anaconda\lib\site-packages (from uvicorn[standard]>=0.18.3->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.1.1)
+Requirement already satisfied: websockets>=10.4 in c:\users\user\anaconda\lib\site-packages (from uvicorn[standard]>=0.18.3->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (16.0)
+Requirement already satisfied: oauthlib>=3.0.0 in c:\users\user\anaconda\lib\site-packages (from requests-oauthlib->kubernetes>=28.1.0->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (3.3.1)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in c:\users\user\anaconda\lib\site-packages (from sympy->onnxruntime>=1.14.1->chromadb>=0.5.0->-r backend/requirements.txt (line 8)) (1.3.0)
+Downloading fastapi-0.115.0-py3-none-any.whl (94 kB)
+Downloading pydantic-2.9.0-py3-none-any.whl (434 kB)
+Downloading uvicorn-0.30.0-py3-none-any.whl (62 kB)
+Downloading python_dotenv-1.0.0-py3-none-any.whl (19 kB)
+Downloading pandas-3.0.3-cp313-cp313-win_amd64.whl (9.8 MB)
+   ---------------------------------------- 9.8/9.8 MB 1.8 MB/s  0:00:05
+Downloading playwright-1.46.0-py3-none-win_amd64.whl (29.8 MB)
+   ---------------------------------------- 29.8/29.8 MB 1.2 MB/s  0:00:24
+Downloading httpx-0.27.0-py3-none-any.whl (75 kB)
+Downloading pydantic_core-2.23.2-cp313-none-win_amd64.whl (1.9 MB)
+   ---------------------------------------- 1.9/1.9 MB 372.7 kB/s  0:00:05
+Downloading pyee-11.1.0-py3-none-any.whl (15 kB)
+Downloading starlette-0.38.6-py3-none-any.whl (71 kB)
+Downloading langchain_chroma-0.2.4-py3-none-any.whl (11 kB)
+Downloading python_pptx-1.0.2-py3-none-any.whl (472 kB)
+Downloading xlsxwriter-3.2.9-py3-none-any.whl (175 kB)
+Building wheels for collected packages: pyyaml, greenlet
+  Building wheel for pyyaml (pyproject.toml): started
+  Building wheel for pyyaml (pyproject.toml): finished with status 'done'
+  Created wheel for pyyaml: filename=pyyaml-6.0.1-cp313-cp313-win_amd64.whl size=45473 sha256=de923a49c0ee0953dc4c32cd7c59b6574ae8092cd56af765956fde8ced811b75
+  Stored in directory: C:\Users\User\AppData\Local\Temp\pip-ephem-wheel-cache-tjxhierx\wheels\9c\9e\34\1e1548811b63a9d001469f21797e8b7d5c216d8eb928e7d6ad
+  Building wheel for greenlet (pyproject.toml): started
+  Building wheel for greenlet (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Building wheel for greenlet (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [123 lines of output]
+  C:\Users\User\AppData\Local\Temp\pip-build-env-s3pw1b0m\overlay\Lib\site-packages\setuptools\dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running bdist_wheel
+  running build
+  running build_py
+  creating build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\__init__.py -> build\lib.win-amd64-cpython-313\greenlet
+  creating build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\__init__.py -> build\lib.win-amd64-cpython-313\greenlet\platform
+  creating build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\fail_clearing_run_switches.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\fail_cpp_exception.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\fail_initialstub_already_started.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\fail_slp_switch.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\fail_switch_three_greenlets.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\fail_switch_three_greenlets2.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\fail_switch_two_greenlets.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\leakcheck.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_contextvars.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_cpp.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_extension_interface.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_gc.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_generator.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_generator_nested.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_greenlet.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_greenlet_trash.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_leaks.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_stack_saved.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_throw.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_tracing.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_version.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\test_weakref.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\__init__.py -> build\lib.win-amd64-cpython-313\greenlet\tests
+  running egg_info
+  writing src\greenlet.egg-info\PKG-INFO
+  writing dependency_links to src\greenlet.egg-info\dependency_links.txt
+  writing requirements to src\greenlet.egg-info\requires.txt
+  writing top-level names to src\greenlet.egg-info\top_level.txt
+  reading manifest file 'src\greenlet.egg-info\SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  warning: no previously-included files found matching 'benchmarks\*.json'
+  no previously-included directories found matching 'docs\_build'
+  warning: no files found matching '*.py' under directory 'appveyor'
+  warning: no previously-included files matching '*.pyc' found anywhere in distribution
+  warning: no previously-included files matching '*.pyd' found anywhere in distribution
+  warning: no previously-included files matching '*.so' found anywhere in distribution
+  warning: no previously-included files matching '.coverage' found anywhere in distribution
+  adding license file 'LICENSE'
+  adding license file 'LICENSE.PSF'
+  adding license file 'AUTHORS'
+  writing manifest file 'src\greenlet.egg-info\SOURCES.txt'
+  copying src\greenlet\TBrokenGreenlet.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\TExceptionState.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\TGreenlet.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\TGreenletGlobals.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\TMainGreenlet.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\TPythonState.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\TStackState.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\TThreadStateDestroy.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\TUserGreenlet.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet.cpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet.h -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_allocator.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_compiler_compat.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_cpython_add_pending.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_cpython_compat.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_exceptions.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_greenlet.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_internal.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_refs.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_slp_switch.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_thread_state.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_thread_state_dict_cleanup.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\greenlet_thread_support.hpp -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\slp_platformselect.h -> build\lib.win-amd64-cpython-313\greenlet
+  copying src\greenlet\platform\setup_switch_x64_masm.cmd -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_aarch64_gcc.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_alpha_unix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_amd64_unix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_arm32_gcc.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_arm32_ios.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_arm64_masm.asm -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_arm64_masm.obj -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_arm64_msvc.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_csky_gcc.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_loongarch64_linux.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_m68k_gcc.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_mips_unix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_ppc64_aix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_ppc64_linux.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_ppc_aix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_ppc_linux.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_ppc_macosx.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_ppc_unix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_riscv_unix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_s390_unix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_sparc_sun_gcc.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_x32_unix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_x64_masm.asm -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_x64_masm.obj -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_x64_msvc.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_x86_msvc.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\platform\switch_x86_unix.h -> build\lib.win-amd64-cpython-313\greenlet\platform
+  copying src\greenlet\tests\_test_extension.c -> build\lib.win-amd64-cpython-313\greenlet\tests
+  copying src\greenlet\tests\_test_extension_cpp.cpp -> build\lib.win-amd64-cpython-313\greenlet\tests
+  running build_ext
+  building 'greenlet._greenlet' extension
+  creating build\temp.win-amd64-cpython-313\Release\src\greenlet
+  "C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\bin\HostX86\x64\cl.exe" /c /nologo /O2 /W3 /GL /DNDEBUG /MD -DWIN32=1 -IC:\Users\User\anaconda\include -IC:\Users\User\anaconda\Include "-IC:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include" "-IC:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\ATLMFC\include" "-IC:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Auxiliary\VS\include" "-IC:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt" "-IC:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um" /EHsc /Tpsrc/greenlet/greenlet.cpp /Fobuild\temp.win-amd64-cpython-313\Release\src\greenlet\greenlet.obj /EHsr /GT
+  greenlet.cpp
+  C:\Users\User\anaconda\include\internal/pycore_frame.h(8): fatal error C1189: #error:  "this header requires Py_BUILD_CORE define"
+  error: command 'C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\x64\\cl.exe' failed with exit code 2
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for greenlet
+Successfully built pyyaml
+Failed to build greenlet
+error: failed-wheel-build-for-install
+
+Failed to build installable wheels for some pyproject.toml based projects
+
+greenlet

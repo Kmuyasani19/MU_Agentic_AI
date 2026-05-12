@@ -1,0 +1,18 @@
+# Navigate to backend directory
+cd mulungushi-agent/backend
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Install Playwright browsers
+playwright install chromium
+
+# Create .env file with your OpenAI API key
+echo "OPENAI_API_KEY=your-key-here" > .env
+
+# Run the server
+python main.py

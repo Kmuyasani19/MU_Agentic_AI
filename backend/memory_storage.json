@@ -1,0 +1,30 @@
+{
+  "c3b95117-957e-49dd-945b-45e51284a1e0": {
+    "session_id": "c3b95117-957e-49dd-945b-45e51284a1e0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "lets start over",
+        "timestamp": "2026-05-12T00:36:08.765513"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm not sure how to help with that. Try asking about:\n- Programs offered\n- Fees and payments\n- Your grades or balance (requires login)\n- Exam dates",
+        "timestamp": "2026-05-12T00:36:08.769143"
+      },
+      {
+        "role": "user",
+        "content": "login#",
+        "timestamp": "2026-05-12T00:36:21.477102"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm not sure how to help with that. Try asking about:\n- Programs offered\n- Fees and payments\n- Your grades or balance (requires login)\n- Exam dates",
+        "timestamp": "2026-05-12T00:36:21.498681"
+      }
+    ],
+    "logged_in": false,
+    "last_active": "2026-05-12T00:36:08.743641",
+    "pending_query": null
+  }
+}
